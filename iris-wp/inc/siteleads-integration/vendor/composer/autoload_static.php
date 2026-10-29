@@ -4,39 +4,32 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInitf392f9084a1d7671ecae87ad6df536ee
+class ComposerStaticInitc0dee574303eee4bf92f635e7d8531f7
 {
     public static $prefixLengthsPsr4 = array (
-        'I' => 
+        'I' =>
         array (
             'IrisWPTheme\\SiteLeadsThemeKit\\' => 30,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
-        'IrisWPTheme\\SiteLeadsThemeKit\\' => 
+        'IrisWPTheme\\SiteLeadsThemeKit\\' =>
         array (
             0 => __DIR__ . '/../..' . '/src',
         ),
     );
 
     public static $classMap = array (
-        'IrisWPTheme\\SiteLeadsThemeKit\\Bootstrap' => __DIR__ . '/../..' . '/src/Bootstrap.php',
-        'IrisWPTheme\\SiteLeadsThemeKit\\Customizer\\Controls\\SiteLeadsIntegrationButton' => __DIR__ . '/../..' . '/src/Customizer/Controls/SiteLeadsIntegrationButton.php',
-        'IrisWPTheme\\SiteLeadsThemeKit\\Customizer\\Sections\\SiteLeadsSection' => __DIR__ . '/../..' . '/src/Customizer/Sections/SiteLeadsSection.php',
-        'IrisWPTheme\\SiteLeadsThemeKit\\Flags' => __DIR__ . '/../..' . '/src/Flags.php',
-        'IrisWPTheme\\SiteLeadsThemeKit\\Hooks' => __DIR__ . '/../..' . '/src/Hooks.php',
-        'IrisWPTheme\\SiteLeadsThemeKit\\Singleton' => __DIR__ . '/../..' . '/src/Singleton.php',
-        'IrisWPTheme\\SiteLeadsThemeKit\\SiteLeads' => __DIR__ . '/../..' . '/src/SiteLeads.php',
-        'IrisWPTheme\\SiteLeadsThemeKit\\Theme' => __DIR__ . '/../..' . '/src/Theme.php',
+        'Composer\\InstalledVersions' => __DIR__ . '/..' . '/composer/InstalledVersions.php',
     );
 
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInitf392f9084a1d7671ecae87ad6df536ee::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInitf392f9084a1d7671ecae87ad6df536ee::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInitf392f9084a1d7671ecae87ad6df536ee::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInitc0dee574303eee4bf92f635e7d8531f7::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInitc0dee574303eee4bf92f635e7d8531f7::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInitc0dee574303eee4bf92f635e7d8531f7::$classMap;
 
         }, null, ClassLoader::class);
     }
